@@ -1,0 +1,22 @@
+/* Minimal overrides for the WeChat QR iframe */
+.impowerBox .qrcode {
+  width: 280px !important;
+  height: 280px !important;
+}
+
+.impowerBox .qrcode img {
+  width: 280px !important;
+  height: 280px !important;
+  object-fit: contain !important;
+}
+
+.impowerBox {
+  text-align: center !important;
+}
+
+.impowerBox .title,
+.impowerBox .info {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
