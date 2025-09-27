@@ -1,5 +1,7 @@
 # WeChat + Better Auth (Minimal Example)
 
+English | [中文](README.zh-CN.md)
+
 This is a minimal Next.js example that integrates a custom WeChat OAuth plugin with Better Auth. It shows:
 
 - a server plugin that defines `/sign-in/wechat` and `/oauth2/callback/wechat`
@@ -73,3 +75,14 @@ pnpm dev --port 3005
 - The client parses the auth URL returned by the server and decodes `redirect_uri` before passing it to `WxLogin`.
 - For new users, a synthetic email `{id}@${WECHAT_SYNTHETIC_EMAIL_DOMAIN}` is generated to satisfy unique/not-null constraints.
 
+## Connect
+
+Follow my YouTube channel:
+
+[![](https://pub-661b0ffd786d45edbf52a76c125d28a7.r2.dev/6071736578599_.pic.jpg)](https://www.youtube.com/@opacitylab)
+
+Follow my WeChat Official Account (scan to follow):
+
+![](https://pub-661b0ffd786d45edbf52a76c125d28a7.r2.dev/1_1034442871_179_98_3_973709116_3392e23986a5fcef6eac30b5cd33bc30.png)
+
+Follow my X: https://x.com/ouopacity
